@@ -24,7 +24,9 @@ RUN apt-get update && apt-get install -y \
 COPY ./challenge /home/mr_binary/
 RUN chown -R mr_binary:mr_binary /home/mr_binary
 
-RUN chmod +x /home/mr_binary/start_server.sh /home/mr_binary/run.sh
+RUN chmod +x /home/mr_binary/login
+RUN chmod +x /home/mr_binary/start_server.sh 
+RUN chmod +x /home/mr_binary/run.sh
 
 RUN chown root:root /home/mr_binary/flag_in_here/run_me.exe && \
     chmod 4755 /home/mr_binary/flag_in_here/run_me.exe && \
