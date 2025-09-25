@@ -1,0 +1,3 @@
+gcc -z execstack -fno-stack-protector -no-pie -g -o challenge challenge.c -static
+
+gcc run_me.c -o run_me.exe -static
